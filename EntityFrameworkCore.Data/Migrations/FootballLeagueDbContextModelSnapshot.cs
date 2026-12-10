@@ -59,6 +59,26 @@ namespace EntityFrameworkCore.Data.Migrations
                     b.HasKey("TeamId");
 
                     b.ToTable("Teams");
+
+                    b.HasData(
+                        new
+                        {
+                            TeamId = 1,
+                            CreatedDate = new DateTime(2026, 12, 8, 2, 15, 32, 2, DateTimeKind.Unspecified).AddTicks(9193),
+                            Name = "Tivoli Gardens FC"
+                        },
+                        new
+                        {
+                            TeamId = 2,
+                            CreatedDate = new DateTime(2026, 12, 8, 2, 15, 32, 2, DateTimeKind.Unspecified).AddTicks(9200),
+                            Name = "WaterHouse F.C."
+                        },
+                        new
+                        {
+                            TeamId = 3,
+                            CreatedDate = new DateTime(2026, 12, 8, 2, 15, 32, 2, DateTimeKind.Unspecified).AddTicks(9201),
+                            Name = "Humble Lions F.C."
+                        });
                 });
 #pragma warning restore 612, 618
         }
