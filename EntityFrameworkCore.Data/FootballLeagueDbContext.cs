@@ -35,9 +35,9 @@ namespace EntityFrameworkCore.Data
             //  base.OnConfiguring(optionsBuilder);
             optionsBuilder.UseSqlServer
                 ($"Data Source=(localdb)\\MSSQLLocalDB; Initial Catalog=FootballLeague_EfCore; " +
-                "Encrypt=False").LogTo(Console.WriteLine,LogLevel.Information)
-                .EnableSensitiveDataLogging()
-                .EnableDetailedErrors();
+                "Encrypt=False");//.LogTo(Console.WriteLine,LogLevel.Information)
+               // .EnableSensitiveDataLogging()
+               // .EnableDetailedErrors();
             //EnableDetailedErrors() do not do in production
             // .EnableSensitiveDataLogging(); do not do this in production, it will log sensitive data like passwords, connection strings, etc.
             //using Microsoft.Extensions.Logging was used to log;
